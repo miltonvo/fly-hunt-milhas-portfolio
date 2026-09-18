@@ -58,3 +58,7 @@
 🔗 **Conteúdo clicável abaixo** ⬇️
 
 [![Assista ao vídeo](assets/thumb.png)](https://youtu.be/LClgax5mBpM)
+
+---
+
+📄 Case completo no site da MV Dev Solutions: [https://mvdevsolutions.com.br/projetos/fly-hunt-milhas](https://mvdevsolutions.com.br/projetos/fly-hunt-milhas)

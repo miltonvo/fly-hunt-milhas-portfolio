@@ -49,12 +49,17 @@
 
 ## Demonstration 📺
 
-| ![Image 1](assets/1.png) | ![Image 2](assets/2.png) | ![Image 3](assets/3.png) |
-|:------------------------:|:------------------------:|:------------------------:|
-| ![Image 4](assets/4.png) | ![Image 5](assets/5.png) | ![Image 6](assets/6.png) |
+| ![Flight Search](assets/1.png) | ![Search Results](assets/2.png) | ![Flight Details](assets/3.png) |
+| *Flight Search* | *Search Results* | *Flight Details* |
+| ![Airline Comparison](assets/4.png) | ![User Dashboard](assets/5.png) | ![Monitoring Panel](assets/6.png) |
+| *Airline Comparison* | *User Dashboard* | *Monitoring Panel* |
 
 ### Video Demonstration 🎥
 
 🔗 **Clickable content below** ⬇️
 
 [![Watch the video](assets/thumb.png)](https://youtu.be/LClgax5mBpM)
+
+---
+
+📄 Full case study on the MV Dev Solutions website: [https://mvdevsolutions.com.br/en/projects/fly-hunt-milhas-airline-miles-flight-search-platform](https://mvdevsolutions.com.br/en/projects/fly-hunt-milhas-airline-miles-flight-search-platform)
